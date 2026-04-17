@@ -1,2 +1,2 @@
-# WPC2025
-Presentation for my speech at WPC 2025 in Milan.
+# Tech Sessions
+Technical sessions presented in conferences.
